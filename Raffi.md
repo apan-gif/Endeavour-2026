@@ -1,0 +1,5 @@
+- Nama lengkap: Muhammad Raffi Sahda Fadhilla
+- NIM: 123260200
+- Kelas: IF-E
+- Nama Kelompok: Endeavour
+- Hobi: Bersepeda
