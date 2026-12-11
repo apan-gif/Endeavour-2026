@@ -1,0 +1,5 @@
+- Nama lengkap: Afgan
+- NIM: 123260017
+- Kelas: IF-A
+- Nama Kelompok: Endeavour
+- Hobi: mendengarkan musik
