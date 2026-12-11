@@ -1,0 +1,5 @@
+- Nama lengkap: Jihan Asy Syifa
+- NIM: 123260134
+- Kelas: IF-C
+- Nama Kelompok: Endeavour-2026
+- Hobi: Baca novel, nonton film, dll.
